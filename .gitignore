@@ -1,0 +1,18 @@
+# build output
+build/
+*.nds
+*.elf
+# never commit: vendor data and anything derived from a cartridge or from broadcasts
+tvfw.h
+src/tvfw.h
+# fetched by scripts/fetch-key1.sh, never committed
+src/key1.h
+key1.h
+*.bin
+*.rom
+*.sav
+dstv.cfg
+# host test binaries
+tests/test_*
+!tests/test_*.c
+!tests/test_*.h
